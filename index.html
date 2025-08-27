@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eternal Frames — Wedding Photography</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <meta name="description"
+    content="Eternal Frames — a modern wedding photography portfolio with Tailwind CSS only. Smooth transitions, tasteful hover effects, and subtle animations." />
+
+  <!-- Favicons -->
+  <link rel="icon"
+    href="https://thumbs.dreamstime.com/b/wedding-photography-logo-photography-logo-template-wedding-photography-logo-template-initial-wedding-camera-white-184729291.jpg" />
+</head>
+
+<body class="antialiased text-neutral-800  bg-center selection:text-pink-900">
+  <!-- NAVBAR  -->
+  <header class="sticky top-0 z-50  border-b border-neutral-200 ">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <a href="#home" class="flex items-center gap-2 group">
+          <span
+            class="grid place-items-center w-9 h-9 rounded-full bg-gradient-to-br from-blue-400 to-blue-500 text-white font-black tracking-wider shadow-md transition-transform duration-300 group-hover:rotate-6">EF</span>
+          <span class="font-semibold text-lg">Eternal <span class="text-blue-600">Frames</span></span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-sm">
+          <a href="#portfolio" class="hover:text-rose-600 transition-colors">Portfolio</a>
+          <a href="#about" class="hover:text-rose-600 transition-colors">About</a>
+          <a href="#stories" class="hover:text-rose-600 transition-colors">Stories</a>
+          <a href="#pricing" class="hover:text-rose-600 transition-colors">Pricing</a>
+          <a href="#faq" class="hover:text-rose-600 transition-colors">FAQ</a>
+          <a href="#contact" class="hover:text-rose-600 transition-colors">Contact</a>
+        </nav>
+        <a href="#contact"
+          class="hidden sm:inline-flex items-center rounded-full border border-rose-200 bg-white px-4 py-2 text-sm font-medium text-blue-700 shadow-sm hover:-translate-y-0.5 hover:shadow-md active:translate-y-0 transition-all">Book
+          a Call</a>
+        <button
+          class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full border border-neutral-200 hover:bg-neutral-100 transition"
+          aria-label="Open menu" onclick="document.getElementById('mnav').classList.toggle('hidden')">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mnav" class="md:hidden hidden border-t border-neutral-200 bg-white/90">
+      <div class="mx-auto max-w-7xl px-4 py-3 flex flex-col gap-3 text-sm">
+        <a href="#portfolio" class="hover:text-rose-600">Portfolio</a>
+        <a href="#about" class="hover:text-rose-600">About</a>
+        <a href="#stories" class="hover:text-rose-600">Stories</a>
+        <a href="#pricing" class="hover:text-rose-600">Pricing</a>
+        <a href="#faq" class="hover:text-rose-600">FAQ</a>
+        <a href="#contact" class="hover:text-rose-600">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!--  HERO  -->
+  <section id="home" class="relative">
+    <!-- Background with parallax-y feel using bg-fixed -->
+    <div
+      class="h-[90vh] bg-[url('https://www.redboxdays.gr/wp-content/uploads/2016/12/Santorini-chuppah-ceremony-00028.jpg')] bg-cover bg-center bg-fixed">
+      <div class="h-full w-full bg-gradient-to-t from-black/60 via-black/20 to-black/10">
+        <div class="h-full mx-auto max-w-7xl px-6 flex items-center">
+          <div class="text-white max-w-2xl animate-[fadeIn_1s_ease-out]" style="animation-fill-mode: both;">
+            <p class="uppercase tracking-[0.3em] text-xs sm:text-sm text-white/80">Wedding Photography</p>
+            <h1 class="mt-3 text-4xl sm:text-6xl font-extrabold leading-tight">Timeless photos that feel like <span
+                class="text-blue-300">you</span>.</h1>
+            <p class="mt-4 text-white/90">From the first look to the last dance, we capture the unscripted, the quiet,
+              and the wildly joyful — artfully and unobtrusively.</p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="#portfolio"
+                class="inline-flex items-center rounded-full bg-white text-neutral-900 px-5 py-3 text-sm font-semibold shadow hover:-translate-y-0.5 hover:shadow-lg transition">View
+                Portfolio</a>
+              <a href="#contact"
+                class="inline-flex items-center rounded-full border border-white/40 text-white px-5 py-3 text-sm font-semibold hover:bg-white/10 transition">Check
+                Availability</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUE-->
+  <section class="border-y border-neutral-200 bg-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6">
+      <div
+        class="py-6 flex items-center justify-between gap-6 overflow-x-auto whitespace-nowrap [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]">
+        <span class="text-neutral-500 text-xs">Featured in</span>
+        <div class="flex items-center gap-10 text-neutral-500/80 text-sm">
+          <span class="hover:text-neutral-800 transition">The Knot</span>
+          <span class="hover:text-neutral-800 transition">Vogue Weddings</span>
+          <span class="hover:text-neutral-800 transition">Brides</span>
+          <span class="hover:text-neutral-800 transition">WedMeGood</span>
+          <span class="hover:text-neutral-800 transition">Style Me Pretty</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO GRID -->
+  <section id="portfolio" class="py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between gap-6">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Portfolio</h2>
+          <p class="mt-2 text-neutral-600">Candid, editorial, and everything in-between.</p>
+        </div>
+        <a href="#contact"
+          class="hidden sm:inline-flex items-center rounded-full border border-neutral-200 px-4 py-2 text-sm hover:bg-neutral-100 transition">Book
+          your date</a>
+      </div>
+
+      <!-- Grid -->
+      <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Card -->
+        <a href="#stories"
+          class="group relative overflow-hidden rounded-2xl bg-white shadow hover:shadow-xl transition-shadow">
+          <img src="https://thumbs.dreamstime.com/b/wedding-ceremony-luxury-beach-284649312.jpg"
+            class="h-72 w-full object-cover transition-transform duration-500 group-hover:scale-105"
+            alt="Couple portrait" />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition">
+          </div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <p class="text-sm text-white/70">Editorial • Goa</p>
+            <h3 class="text-lg font-semibold">Sunset by the dunes</h3>
+          </div>
+        </a>
+
+        <a href="#stories"
+          class="group relative overflow-hidden rounded-2xl bg-white shadow hover:shadow-xl transition-shadow">
+          <img
+            src="https://tse2.mm.bing.net/th/id/OIP.lUmOO76WStA9Oux4aSExQAHaE7?w=1499&h=998&rs=1&pid=ImgDetMain&o=7&rm=3"
+            class="h-72 w-full object-cover transition duration-500 group-hover:scale-105" alt="Indoor ceremony" />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition">
+          </div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <p class="text-sm text-white/70">Intimate • Jaipur</p>
+            <h3 class="text-lg font-semibold">Vows at the haveli</h3>
+          </div>
+        </a>
+
+        <a href="#stories"
+          class="group relative overflow-hidden rounded-2xl bg-white shadow hover:shadow-xl transition-shadow">
+          <img src="https://image.wedmegood.com/resized-nw/1300X/wp-content/uploads/2024/05/VAS02056.jpg"
+            class="h-72 w-full object-cover transition duration-500 group-hover:scale-105" alt="Outdoor reception" />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition">
+          </div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <p class="text-sm text-white/70">Reception • Udaipur</p>
+            <h3 class="text-lg font-semibold">Lights on the lake</h3>
+          </div>
+        </a>
+
+        <a href="#stories"
+          class="group relative overflow-hidden rounded-2xl bg-white shadow hover:shadow-xl transition-shadow">
+          <img src="https://i.pinimg.com/originals/f4/5e/04/f45e045d869dcc3522f078887a6d8808.jpg"
+            class="h-72 w-full object-cover transition duration-500 group-hover:scale-105" alt="Bridal details" />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition">
+          </div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <p class="text-sm text-white/70">Details • Delhi</p>
+            <h3 class="text-lg font-semibold">Heirloom saree</h3>
+          </div>
+        </a>
+
+        <a href="#stories"
+          class="group relative overflow-hidden rounded-2xl bg-white shadow hover:shadow-xl transition-shadow">
+          <img
+            src="https://tse2.mm.bing.net/th/id/OIP.FIATxrankURJpo8VbMNz5QHaHa?w=1080&h=1080&rs=1&pid=ImgDetMain&o=7&rm=3"
+            class="h-72 w-full object-cover transition duration-500 group-hover:scale-105" alt="First dance" />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition">
+          </div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <p class="text-sm text-white/70">First Dance • Bangalore</p>
+            <h3 class="text-lg font-semibold">Under fairy lights</h3>
+          </div>
+        </a>
+
+        <a href="#stories"
+          class="group relative overflow-hidden rounded-2xl bg-white shadow hover:shadow-xl transition-shadow">
+          <img src="https://www.theknot.com/tk-media/images/b0e84a56-db35-4752-acdd-c8d39c2743cc~rs_768.h"
+            class="h-72 w-full object-cover transition duration-500 group-hover:scale-105" alt="Haldi ceremony" />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition">
+          </div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <p class="text-sm text-white/70">Haldi • Kerala</p>
+            <h3 class="text-lg font-semibold">Joy in yellow</h3>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT  -->
+  <section id="about" class="py-24 bg-gradient-to-b from-white to-rose-50/50">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+      <div class="relative order-2 lg:order-1">
+        <img
+          src="https://images.squarespace-cdn.com/content/v1/5934da862e69cf4f365eabba/1661405285641-8TY5NQ6YCDL6P1EAVAMK/Galilee-Church-Galilee-Episcopal-Church-Virginia-Beach-Wedding-3704.jpg"
+          class="rounded-3xl shadow-lg w-full h-[520px] object-cover" alt="Photographer at work" />
+        <div
+          class="absolute -bottom-6 -right-6 bg-white rounded-2xl shadow-lg p-5 w-64 border border-neutral-100 hover:-translate-y-1 hover:shadow-xl transition">
+          <p class="text-sm text-neutral-500">Since 2012</p>
+          <p class="mt-1 font-semibold">300+ weddings documented</p>
+        </div>
+      </div>
+      <div class="order-1 lg:order-2">
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Hi, I'm Aarav — your calm-in-the-chaos photographer.
+        </h2>
+        <p class="mt-4 text-neutral-600 leading-relaxed">I believe great wedding photography should feel effortless. I
+          blend documentary candids with editorial portraiture, focusing on connection, movement, and the little
+          in‑between moments that become your family history.</p>
+        <div class="mt-6 grid sm:grid-cols-3 gap-4 text-sm">
+          <div class="rounded-2xl border border-neutral-200 bg-white p-4 shadow-sm hover:shadow transition">
+            <p class="text-neutral-500">Approach</p>
+            <p class="mt-1 font-semibold">Candid + Editorial</p>
+          </div>
+          <div class="rounded-2xl border border-neutral-200 bg-white p-4 shadow-sm hover:shadow transition">
+            <p class="text-neutral-500">Delivery</p>
+            <p class="mt-1 font-semibold">4–6 weeks</p>
+          </div>
+          <div class="rounded-2xl border border-neutral-200 bg-white p-4 shadow-sm hover:shadow transition">
+            <p class="text-neutral-500">Location</p>
+            <p class="mt-1 font-semibold">Across India & beyond</p>
+          </div>
+        </div>
+        <div class="mt-8">
+          <a href="#stories"
+            class="inline-flex items-center rounded-full bg-rose-600 text-white px-5 py-3 text-sm font-semibold shadow hover:-translate-y-0.5 hover:shadow-lg active:translate-y-0 transition">See
+            Wedding Stories</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--  STORIES  -->
+  <section id="stories" class="py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Featured Stories</h2>
+          <p class="mt-2 text-neutral-600">A peek into full‑day coverage.</p>
+        </div>
+        <div class="hidden sm:flex items-center gap-2 text-xs text-neutral-500">
+          <span class="inline-flex h-2 w-2 rounded-full bg-rose-500 animate-ping"></span>
+          <span>Drag sideways</span>
+        </div>
+      </div>
+
+      <!-- Horizontal scroll -->
+      <div
+        class="mt-8 overflow-x-auto [scroll-snap-type:x_mandatory] [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
+        <div class="flex gap-6 pr-6">
+          <!-- Story card -->
+          <article
+            class="min-w-[85%] sm:min-w-[520px] scroll-snap-align-start relative overflow-hidden rounded-3xl bg-white border border-neutral-200 shadow-sm hover:shadow-xl transition">
+            <img src="https://i.pinimg.com/736x/95/b4/48/95b448c435006fc55bfc11bfaab99f84.jpg"
+              class="h-72 w-full object-cover" alt="Beach wedding" />
+            <div class="p-6">
+              <h3 class="text-xl font-semibold">Nisha & Kabir — Goa beach wedding</h3>
+              <p class="mt-2 text-neutral-600">A two‑day celebration with vibrant haldi, barefoot vows, and a dance
+                floor that didn’t quit.</p>
+              <div class="mt-4 flex items-center gap-3 text-sm text-neutral-500">
+                <span>90+ images</span>
+                <span>•</span>
+                <span>2 min read</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="min-w-[85%] sm:min-w-[520px] scroll-snap-align-start relative overflow-hidden rounded-3xl bg-white border border-neutral-200 shadow-sm hover:shadow-xl transition">
+            <img src="https://www.weddingsutra.com/wp-content/gallery/the-wow-weddings/the-wow-weddings-08.jpg"
+              class="h-72 w-full object-cover" alt="Palace wedding" />
+            <div class="p-6">
+              <h3 class="text-xl font-semibold">Anika & Raghav — Udaipur palace soirée</h3>
+              <p class="mt-2 text-neutral-600">Regal charm meets modern whimsy. An editorial sangeet and a sunset pheras
+                ceremony by the lake.</p>
+              <div class="mt-4 flex items-center gap-3 text-sm text-neutral-500">
+                <span>120+ images</span>
+                <span>•</span>
+                <span>3 min read</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="min-w-[85%] sm:min-w-[520px] scroll-snap-align-start relative overflow-hidden rounded-3xl bg-white border border-neutral-200 shadow-sm hover:shadow-xl transition">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.O0jllsYfKZ0DGqNlstOeugHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+              class="h-72 w-full object-cover" alt="Garden wedding" />
+            <div class="p-6">
+              <h3 class="text-xl font-semibold">Maya & Arjun — Bengaluru garden vows</h3>
+              <p class="mt-2 text-neutral-600">Laid‑back brunch ceremony, lush greens, and portraits filled with
+                laughter.</p>
+              <div class="mt-4 flex items-center gap-3 text-sm text-neutral-500">
+                <span>75+ images</span>
+                <span>•</span>
+                <span>2 min read</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="min-w-[85%] sm:min-w-[520px] scroll-snap-align-start relative overflow-hidden rounded-3xl bg-white border border-neutral-200 shadow-sm hover:shadow-xl transition">
+            <img src="https://cdn0.hitched.co.uk/vendor/3704/3_2/960/jpg/img-8602_4_303704-165626155225373.jpeg"
+              class="h-72 w-full object-cover" alt="Beach wedding" />
+            <div class="p-6">
+              <h3 class="text-xl font-semibold">Nisha & Kabir — Goa beach wedding</h3>
+              <p class="mt-2 text-neutral-600">A two‑day celebration with vibrant haldi, barefoot vows, and a dance
+                floor that didn’t quit.</p>
+              <div class="mt-4 flex items-center gap-3 text-sm text-neutral-500">
+                <span>90+ images</span>
+                <span>•</span>
+                <span>2 min read</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING  -->
+  <section id="pricing" class="py-24 bg-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto">
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Packages</h2>
+        <p class="mt-2 text-neutral-600">Transparent, simple options. Custom quotes for destination weddings.</p>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div
+          class="relative rounded-3xl border border-neutral-200 bg-neutral-50/60 p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition">
+          <div
+            class="absolute -top-3 left-6 inline-flex items-center rounded-full bg-white border border-neutral-200 px-3 py-1 text-xs font-medium shadow">
+            Best for Elopements</div>
+          <h3 class="text-xl font-semibold">Classic</h3>
+          <p class="mt-2 text-sm text-neutral-600">6 hours coverage, one photographer</p>
+          <p class="mt-6 text-3xl font-extrabold">₹65,000</p>
+          <ul class="mt-6 space-y-2 text-sm">
+            <li>— 250+ edited photos</li>
+            <li>— Private online gallery</li>
+            <li>— Delivery in 4 weeks</li>
+          </ul>
+          <a href="#contact"
+            class="mt-8 inline-flex items-center rounded-full bg-neutral-900 text-white px-5 py-3 text-sm font-semibold hover:-translate-y-0.5 hover:shadow-lg transition">Enquire</a>
+        </div>
+
+        <!-- Card 2 -->
+        <div
+          class="relative rounded-3xl border-2 border-rose-200 bg-white p-6 shadow-lg hover:shadow-2xl hover:-translate-y-1 transition">
+          <div
+            class="absolute -top-3 left-6 inline-flex items-center rounded-full bg-rose-600 text-white px-3 py-1 text-xs font-semibold shadow">
+            Most Popular</div>
+          <h3 class="text-xl font-semibold">Signature</h3>
+          <p class="mt-2 text-sm text-neutral-600">10 hours coverage, two photographers</p>
+          <p class="mt-6 text-3xl font-extrabold">₹1,25,000</p>
+          <ul class="mt-6 space-y-2 text-sm">
+            <li>— 500+ edited photos</li>
+            <li>— Next‑day sneak peeks</li>
+            <li>— Fine‑art album</li>
+          </ul>
+          <a href="#contact"
+            class="mt-8 inline-flex items-center rounded-full bg-rose-600 text-white px-5 py-3 text-sm font-semibold hover:-translate-y-0.5 hover:shadow-lg transition">Enquire</a>
+        </div>
+
+        <!-- Card 3 -->
+        <div
+          class="relative rounded-3xl border border-neutral-200 bg-neutral-50/60 p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition">
+          <div
+            class="absolute -top-3 left-6 inline-flex items-center rounded-full bg-white border border-neutral-200 px-3 py-1 text-xs font-medium shadow">
+            For Grand Events</div>
+          <h3 class="text-xl font-semibold">Heirloom</h3>
+          <p class="mt-2 text-sm text-neutral-600">2‑day coverage, full team</p>
+          <p class="mt-6 text-3xl font-extrabold">₹2,35,000</p>
+          <ul class="mt-6 space-y-2 text-sm">
+            <li>— 900+ edited photos</li>
+            <li>— 48‑hour highlights</li>
+            <li>— 2 premium albums</li>
+          </ul>
+          <a href="#contact"
+            class="mt-8 inline-flex items-center rounded-full bg-neutral-900 text-white px-5 py-3 text-sm font-semibold hover:-translate-y-0.5 hover:shadow-lg transition">Enquire</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-24 bg-gradient-to-b from-rose-50/60 to-white">
+    <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Frequently asked</h2>
+        <p class="mt-2 text-neutral-600">All the details so you can feel fully prepared.</p>
+      </div>
+      <div class="mt-8 grid gap-4">
+        <details class="group rounded-2xl border border-neutral-200 bg-white p-6 shadow-sm open:shadow-md transition">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4">
+            <span class="font-semibold">Do you travel for destination weddings?</span>
+            <span class="rounded-full border border-neutral-200 p-1 transition group-open:rotate-45">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4v16m8-8H4" />
+              </svg>
+            </span>
+          </summary>
+          <p class="mt-3 text-neutral-700">Absolutely. We’ve photographed celebrations across India and internationally.
+            Travel + stay are quoted fairly based on your location.</p>
+        </details>
+
+        <details class="group rounded-2xl border border-neutral-200 bg-white p-6 shadow-sm open:shadow-md transition">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4">
+            <span class="font-semibold">How many images will we receive?</span>
+            <span class="rounded-full border border-neutral-200 p-1 transition group-open:rotate-45">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4v16m8-8H4" />
+              </svg>
+            </span>
+          </summary>
+          <p class="mt-3 text-neutral-700">Typically 70–100 images per hour of coverage, carefully curated and edited in
+            our signature style.</p>
+        </details>
+
+        <details class="group rounded-2xl border border-neutral-200 bg-white p-6 shadow-sm open:shadow-md transition">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4">
+            <span class="font-semibold">What’s your turnaround time?</span>
+            <span class="rounded-full border border-neutral-200 p-1 transition group-open:rotate-45">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4v16m8-8H4" />
+              </svg>
+            </span>
+          </summary>
+          <p class="mt-3 text-neutral-700">Sneak peeks within 48 hours; full gallery in 4–6 weeks depending on the
+            season.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-24 bg-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Let’s make something beautiful</h2>
+          <p class="mt-3 text-neutral-600">Share your dates, venue, and a little about your vision. We’ll get back
+            within 24 hours.</p>
+          <div class="mt-8 rounded-3xl border border-neutral-200 bg-neutral-50 p-6">
+            <div class="flex items-center gap-3">
+              <span
+                class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-rose-600 text-white font-bold">✉️</span>
+              <div>
+                <p class="font-semibold">hello@eternalframes.in</p>
+                <p class="text-sm text-neutral-600">+91 98 76 543210</p>
+              </div>
+            </div>
+            <div class="mt-6 grid sm:grid-cols-2 gap-4 text-sm">
+              <div class="rounded-xl bg-white border border-neutral-200 p-4 shadow-sm hover:shadow transition">
+                <p class="text-neutral-500">Base</p>
+                <p class="font-semibold">Kochi, Kerala</p>
+              </div>
+              <div class="rounded-xl bg-white border border-neutral-200 p-4 shadow-sm hover:shadow transition">
+                <p class="text-neutral-500">Travel</p>
+                <p class="font-semibold">All India + Intl.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form (non-functional placeholder) -->
+        <form class="rounded-3xl border border-neutral-200 bg-white p-6 shadow-sm hover:shadow-md transition"
+          onsubmit="event.preventDefault()">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <label class="text-sm">First name
+              <input required
+                class="mt-1 w-full rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2 outline-none focus:border-rose-400 focus:bg-white transition" />
+            </label>
+            <label class="text-sm">Last name
+              <input required
+                class="mt-1 w-full rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2 outline-none focus:border-rose-400 focus:bg-white transition" />
+            </label>
+            <label class="text-sm sm:col-span-2">Email
+              <input type="email" required
+                class="mt-1 w-full rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2 outline-none focus:border-rose-400 focus:bg-white transition" />
+            </label>
+            <label class="text-sm">Wedding date
+              <input type="date"
+                class="mt-1 w-full rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2 outline-none focus:border-rose-400 focus:bg-white transition" />
+            </label>
+            <label class="text-sm">Location
+              <input
+                class="mt-1 w-full rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2 outline-none focus:border-rose-400 focus:bg-white transition" />
+            </label>
+            <label class="text-sm sm:col-span-2">Message
+              <textarea rows="4"
+                class="mt-1 w-full rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2 outline-none focus:border-rose-400 focus:bg-white transition"
+                placeholder="Tell us about your celebration…"></textarea>
+            </label>
+          </div>
+          <button
+            class="mt-6 inline-flex items-center rounded-full bg-neutral-900 text-white px-5 py-3 text-sm font-semibold hover:-translate-y-0.5 hover:shadow-lg active:translate-y-0 transition">Send
+            enquiry</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t  border-neutral-200 text-black h-200">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 ">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 text-sm ">
+        <div>
+          <p class="font-semibold">Eternal Frames</p>
+          <p class="mt-2 text-neutral-600">Wedding photography that’s honest, modern, and warm.</p>
+        </div>
+        <div>
+          <p class="font-semibold">Explore</p>
+          <ul class="mt-2 space-y-2 text-neutral-600">
+            <li><a class="hover:text-rose-600 transition" href="#portfolio">Portfolio</a></li>
+            <li><a class="hover:text-rose-600 transition" href="#stories">Stories</a></li>
+            <li><a class="hover:text-rose-600 transition" href="#pricing">Pricing</a></li>
+            <li><a class="hover:text-rose-600 transition" href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-semibold">Contact</p>
+          <ul class="mt-2 space-y-2 text-neutral-600">
+            <li>hello@eternalframes.in</li>
+            <li>+91 98 76 543210</li>
+            <li>Kochi, Kerala</li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-semibold">Follow</p>
+          <div class="mt-2 flex gap-3">
+            <a href="#" class="rounded-full border border-neutral-200 p-2 hover:bg-neutral-100 transition"
+              aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M7 2C4.243 2 2 4.243 2 7v10c0 2.757 2.243 5 5 5h10c2.757 0 5-2.243 5-5V7c0-2.757-2.243-5-5-5H7zm0 2h10c1.654 0 3 1.346 3 3v10c0 1.654-1.346 3-3 3H7c-1.654 0-3-1.346-3-3V7c0-1.654 1.346-3 3-3zm5 3a6 6 0 100 12 6 6 0 000-12zm0 2a4 4 0 110 8 4 4 0 010-8zm5.5-.75a.75.75 0 11-1.5 0 .75.75 0 011.5 0z" />
+              </svg>
+            </a>
+            <a href="#" class="rounded-full border border-neutral-200 p-2 hover:bg-neutral-100 transition"
+              aria-label="Pinterest">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2C6.486 2 2 6.262 2 11.5 2 15 4.158 18 7.363 19.35c-.102-.828-.193-2.1.04-3 .21-.87 1.356-5.54 1.356-5.54s-.345-.69-.345-1.71c0-1.6.928-2.8 2.082-2.8.98 0 1.453.75 1.453 1.65 0 1-.64 2.5-.973 3.88-.277 1.18.59 2.15 1.746 2.15 2.095 0 3.7-2.21 3.7-5.39 0-2.82-2.03-4.8-4.93-4.8-3.36 0-5.34 2.52-5.34 5.12 0 1 .39 2.08.87 2.66.1.12.12.22.09.34-.1.38-.29 1.18-.33 1.35-.05.22-.17.27-.4.16-1.49-.69-2.42-2.86-2.42-4.6 0-3.75 2.73-7.2 7.88-7.2 4.14 0 7.36 2.95 7.36 6.9 0 4.11-2.58 7.42-6.18 7.42-1.24 0-2.41-.64-2.8-1.39l-.76 2.89c-.27 1.04-1.01 2.34-1.51 3.14 1.13.35 2.33.54 3.57.54 5.514 0 9.999-3.762 9.999-9 0-5.238-4.485-9-10-9z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="mt-8 flex items-center justify-between text-xs text-neutral-500">
+        <p>© <span id="yr"></span> Eternal Frames. All rights reserved.</p>
+        <a href="#home"
+          class="inline-flex items-center gap-1 rounded-full border border-neutral-200 px-3 py-1 hover:bg-neutral-100 transition">Back
+          to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Minimal JS used only to set current year & mobile nav -->
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Tiny, inline fade-in keyframes via native CSS (works without Tailwind build) -->
+  <style>
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</body>
+
+</html>
